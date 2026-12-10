@@ -41,7 +41,7 @@
 
 1. 방문자가 4문항짜리 30초 자가진단에 답합니다. 학년, 약한 영역, 증상, 목표를 묻습니다.
 2. 답변이 상담 폼의 학년과 메모에 자동으로 들어갑니다.
-3. 과정 카드에서 "상담 문의"를 누르면 메모에 그 과정이 들어갑니다.
+3. 커리큘럼에서 "‘과정명’ 시간표 · 입학 상담 받기" 버튼을 누르면 메모에 그 과정이 들어갑니다.
 4. 신청하면 입력값을 확인한 뒤 화면에 접수 코드를 보여 줍니다. 코드는 `진-1234` 모양이고, 브라우저 화면에서만 만듭니다. 어디로도 전송되지 않습니다.
 
 문항은 [`src/data/funnelData.ts`](src/data/funnelData.ts)에 있습니다.
@@ -78,6 +78,7 @@ npm run dev
 
 ```text
 .
+├── .gitignore
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -86,6 +87,7 @@ npm run dev
 ├── tailwind.config.js
 ├── postcss.config.js
 ├── tsconfig.json
+├── tsconfig.tsbuildinfo
 ├── public/assets/        # 로고, 파비콘, 아이콘, OG 배너
 └── src/
     ├── main.tsx
