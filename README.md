@@ -41,7 +41,7 @@ The consultation form is a **front-end demo**. It makes no server calls and stor
 
 1. The visitor answers a 30-second self-check with 4 questions: grade, weak area, symptom, and goal.
 2. The answers fill in the grade and memo fields of the consultation form.
-3. Pressing "상담 문의" on a course card fills the memo with that course.
+3. In the curriculum section, pressing the "‘course name’ 시간표 · 입학 상담 받기" button puts that course into the memo.
 4. On submit, the form checks the input and shows a receipt code on screen. The code looks like `진-1234` and is made in the browser only. Nothing is sent anywhere.
 
 The questions are defined in [`src/data/funnelData.ts`](src/data/funnelData.ts).
@@ -78,6 +78,7 @@ Form data is not sent or stored. If you connect the form to a real backend, add 
 
 ```text
 .
+├── .gitignore
 ├── index.html
 ├── package.json
 ├── package-lock.json
@@ -86,6 +87,7 @@ Form data is not sent or stored. If you connect the form to a real backend, add 
 ├── tailwind.config.js
 ├── postcss.config.js
 ├── tsconfig.json
+├── tsconfig.tsbuildinfo
 ├── public/assets/        # logos, favicons, icon, OG banner
 └── src/
     ├── main.tsx
